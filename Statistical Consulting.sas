@@ -31,8 +31,8 @@ run;
 data aa.data;
 set aa.data;
 if HE_BMI < 18.5 then BMI=1; *저체중 : BMI=1;
-else if HE_BMI <24.9 then BMI=2; *정상체중 : BMI=2;
-else if HE_BMI >25.0 then BMI=3; *비만체중 : BMI=3;
+else if HE_BMI <25.0 then BMI=2; *정상체중 : BMI=2;
+else if HE_BMI >=25.0 then BMI=3; *비만체중 : BMI=3;
 if BMI NE .;
 run;
 
